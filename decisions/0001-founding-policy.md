@@ -1,6 +1,6 @@
 # 0001. Founding policy: decision rights and code authority
 
-- **Status:** accepted
+- **Status:** accepted. [Decision 0011](0011-acting-technical-lead.md) updates the appointment in item 2.
 - **Date:** 2026-10-27
 - **Decided by:** founder, Jason
 - **Recorded by:** Claude (technical lead)
