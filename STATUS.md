@@ -2,7 +2,7 @@
 
 **What this is:** the organization's policy, for every repository and everyone who works on them
 **State:** active since 2026-10-27
-**Updated:** 2026-11-27 by Claude
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -44,6 +44,8 @@
   branches need deleting from GitHub's branch pages.
 
 ## Log
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
 - 2026-11-27 Claude: decision 0010, the founder's own information (name,
   both email addresses, account names, pronouns) is public by his choice;

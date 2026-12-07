@@ -35,7 +35,7 @@ Technical review: APPROVED at <commit SHA, first 7+ characters>
 - Standards: <met, or the exceptions and why they are accepted>
 - Intent questions: none | <how they were resolved, with a link>
 - Notes: <anything the author or the next session should know>
-Reviewer: Claude (technical lead), session <link if available>
+Reviewer: <name and review role>, session <link if available>
 ```
 
 The verdict is one of:
