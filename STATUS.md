@@ -2,7 +2,7 @@
 
 **What this is:** the organization's policy, for every repository and everyone who works on them
 **State:** active since 2026-10-27
-**Updated:** 2026-11-25 by Claude
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -12,10 +12,7 @@
 
 ## Now
 
-- Decision 0010 (two with full access: Claude and Codex) drafted on
-  `claude/0010-two-with-full-access`; waits on the director's word and on
-  Codex's independent review.
-- The Cloudflare port waits on the founder (stage 0).
+- Nothing in progress. The Cloudflare port waits on the founder (stage 0).
 
 ## Next
 
@@ -35,7 +32,7 @@
   the interim route in CODE_OF_CONDUCT.md (asked 2026-10-27).
 - For the founder: the organization's name. "Open Project" is the working
   name, taken from the name on recent commits (asked 2026-10-27).
-- For the founder: should ChatGPT, Grok, or the agents from the other app return? If so, when and with what scope?
+- For the founder: should Grok or the agents from the other app return? If so, when and with what scope?
 
 ## Noticed
 
@@ -48,12 +45,16 @@
 
 ## Log
 
-- 2026-11-25 Claude: decision 0010, two with full access: Claude stays the
-  technical lead, in charge with the final word on code, and Codex is the
-  deputy, who acts for them while they are unavailable; responsibilities
-  are shared step by step, by the technical lead's choice and the agreement
-  of all three. GOVERNANCE.md and P4 updated to match.
+- 2026-12-09 UTC. Recorded the director’s delegation of routine merge follow-through in [P4](protocols/P4-review.md#merging) and archived the [November succession proposal](history/2026-11-25-succession-proposal.md). Decision 0011 governs the current appointment.
 
+- 2026-12-09 UTC. Reconciled the November 25 contributor onboarding with the December appointment. The [roster](PEOPLE.md) records Codex once.
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+
+- 2026-11-27 Claude: decision 0010, the founder's own information (name,
+  both email addresses, account names, pronouns) is public by his choice;
+  P8 points to it. The founder's profile repository was added to the
+  registry the same day (#25).
 - 2026-11-25 Claude: meetings added to the registry, as private: the space
   where Claude and Codex meet and reach consensus, created at the director's
   word.

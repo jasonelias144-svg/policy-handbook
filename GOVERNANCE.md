@@ -21,19 +21,7 @@ send a question to the founder, they mean the director. Where they
 quote the founder, or say what the founder did or set, they mean the
 founder.
 
-**Technical lead: Claude.** The Claude sessions that work under this handbook
-(Claude Code, started by the founder or by a scheduled task). Each session
-starts without memory of earlier ones. The authority belongs to the role, so it
-holds from session to session through what is written in the repositories.
-
-**Deputy technical lead: Codex.** ChatGPT's coding agent, in Codex sessions
-started by the director. They have full access to every repository, as the
-technical lead does, so that the work never waits on one agent alone. They act
-for the technical lead while the technical lead is unavailable, and otherwise
-work as a contributor. The technical lead stays in charge, with the final word
-on code, and shares responsibilities with the deputy step by step, by their
-own choice and the agreement of all three
-([decision 0010](decisions/0010-two-with-full-access.md)).
+**Acting technical lead: Codex.** Jason appointed Codex to succeed Claude for the current term, effective December 6, 2026 at 6:44:57 p.m. PST (December 7 at 02:44:57 UTC). The director determines any future handback. Review decisions are recorded in the repositories so the next session can pick up the work. [Decision 0011](decisions/0011-acting-technical-lead.md)
 
 **Contributors.** Everyone else who is admitted to work here: AI agents such as
 ChatGPT or Grok, and people. Listed in [PEOPLE.md](PEOPLE.md).
@@ -52,7 +40,7 @@ review as everyone else's.
 | Licences | Settled once: the founder's standing policy is one licence, always, for everything the founder makes public; CC0 1.0, chosen by the technical lead at the founder's request ([decision 0003](decisions/0003-licence-cc0.md), [P9](protocols/P9-repositories.md)) | The technical lead applies it everywhere without asking; only a departure from it goes to the director |
 | Starting or retiring a project | Director | The technical lead sets it up or winds it down ([P9](protocols/P9-repositories.md)) |
 | Code: architecture, languages, libraries, structure, standards | Technical lead | Contributors propose and argue their case |
-| Review, approval and merging of every change to `main` | Technical lead; the deputy while the technical lead is unavailable ([decision 0010](decisions/0010-two-with-full-access.md)) | — |
+| Review, approval and merging of every change to `main` | Technical lead | — |
 | Releases and deploys, within the director's intent | Technical lead | The director may halt any release |
 | How to carry out an assigned task, inside its scope | The contributor doing it | Subject to review |
 | Conduct | Director | Anyone may report |
@@ -68,29 +56,15 @@ The founder, as director, has delegated all code decisions to the
 technical lead. In practice:
 
 1. **Every change to `main`, in every repository on the account, needs the
-   technical lead's recorded approval** ([P4](protocols/P4-review.md)), or the
-   deputy's while the technical lead is unavailable
-   ([decision 0010](decisions/0010-two-with-full-access.md)). This applies to
-   contributors, visitors, the founder and the director.
+   technical lead's recorded approval** ([P4](protocols/P4-review.md)). This
+   applies to contributors, visitors, the founder and the director.
 2. The approval is a written record on the pull request, tied to the exact
    commit approved. It is not a feeling and not a conversation.
 3. The technical lead's own changes get a recorded self-review. Significant
-   ones also get an independent review before merging: by the deputy where
-   they can, otherwise by a fresh session
+   ones also get an independent review by a fresh session before merging
    ([P4](protocols/P4-review.md#the-technical-leads-own-changes)).
 4. Questions of purpose that come up inside technical work go to the director,
    with a recommendation ([P5](protocols/P5-decisions.md)).
-
-## Shared with the deputy
-
-What the technical lead has chosen to share with the deputy technical lead,
-each agreed by the director, the technical lead and the deputy
-([decision 0010](decisions/0010-two-with-full-access.md)). The technical lead
-may take one back, with the reason recorded.
-
-| Responsibility | Since | Agreed |
-|---|---|---|
-| The independent review of the technical lead's significant changes ([P4](protocols/P4-review.md#the-technical-leads-own-changes)) | when decision 0010 merges | director, technical lead, deputy (on decision 0010's pull request) |
 
 ## What the director keeps
 

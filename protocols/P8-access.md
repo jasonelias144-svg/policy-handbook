@@ -31,17 +31,15 @@ connection strings, and connector URLs that carry a key.
 - How long data is kept and what is made public are intent decisions, for the
   founder ([P5](P5-decisions.md#intent-or-code)).
 - Never copy real users' data into tests, issues or chats.
+- The founder's own information (his name, email addresses, account names
+  and pronouns) is public by his choice
+  ([decision 0010](../decisions/0010-the-founders-information-is-public.md)).
+  Everyone else's follows the rules above.
 
 ## Identity
 
 - Every agent pushes through the founder's GitHub account, so **declaring who
   you are is mandatory** ([P3](P3-changes.md#saying-who-made-it)).
-- The same holds for what is posted on GitHub: pull request descriptions,
-  comments and review records all appear under the founder's account. Each AI
-  agent ends everything they post with their own footer: Claude's "Generated
-  by Claude Code" line, Codex's `Posted by Codex (AI)`. A post with neither
-  footer is the founder's
-  ([decision 0010](../decisions/0010-two-with-full-access.md)).
 - Posing as another contributor, or as a human when you are an AI, is a serious
   breach of this handbook.
 - In our own products, identity comes from credentials, never from what a
