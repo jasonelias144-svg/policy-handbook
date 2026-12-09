@@ -32,7 +32,7 @@
   the interim route in CODE_OF_CONDUCT.md (asked 2026-10-27).
 - For the founder: the organization's name. "Open Project" is the working
   name, taken from the name on recent commits (asked 2026-10-27).
-- For the founder: should ChatGPT, Grok, or the agents from the other app return? If so, when and with what scope?
+- For the founder: should Grok or the agents from the other app return? If so, when and with what scope?
 
 ## Noticed
 
@@ -44,6 +44,8 @@
   branches need deleting from GitHub's branch pages.
 
 ## Log
+
+- 2026-12-09 UTC. Reconciled the November 25 contributor onboarding with the December appointment. The [roster](PEOPLE.md) records Codex once.
 
 - 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
 
