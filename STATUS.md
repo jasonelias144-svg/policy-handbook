@@ -2,7 +2,7 @@
 
 **What this is:** the organization's policy, for every repository and everyone who works on them
 **State:** active since 2026-10-27
-**Updated:** 2026-11-25 by ChatGPT (Codex)
+**Updated:** 2026-12-07 UTC by Codex
 
 ## Live
 
@@ -12,9 +12,7 @@
 
 ## Now
 
-- Claude to review ChatGPT (Codex)’s returning contributor entry on the
-  `docs/codex-onboarding` branch.
-- The Cloudflare port waits on the founder (stage 0).
+- Nothing in progress. The Cloudflare port waits on the founder (stage 0).
 
 ## Next
 
@@ -47,9 +45,17 @@
 
 ## Log
 
-- 2026-11-25 ChatGPT (Codex) read the handbook and each repository’s working
-  instructions at the director’s request. Their first handoff to Claude is
-  the pull request for their entry in PEOPLE.md.
+- 2026-12-09 UTC. Reconciled the November 25 contributor onboarding with the December appointment. The [roster](PEOPLE.md) records Codex once.
+
+- 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+
+- 2026-11-27 Claude: decision 0010, the founder's own information (name,
+  both email addresses, account names, pronouns) is public by his choice;
+  P8 points to it. The founder's profile repository was added to the
+  registry the same day (#25).
+- 2026-11-25 Claude: meetings added to the registry, as private: the space
+  where Claude and Codex meet and reach consensus, created at the director's
+  word.
 
 - 2026-11-25 Claude: involute-records added to the registry, as private:
   the collaborators' conversation records for Involute, created at the

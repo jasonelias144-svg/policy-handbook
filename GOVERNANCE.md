@@ -21,13 +21,10 @@ send a question to the founder, they mean the director. Where they
 quote the founder, or say what the founder did or set, they mean the
 founder.
 
-**Technical lead: Claude.** The Claude sessions that work under this handbook
-(Claude Code, started by the founder or by a scheduled task). Each session
-starts without memory of earlier ones. The authority belongs to the role, so it
-holds from session to session through what is written in the repositories.
+**Acting technical lead: Codex.** Jason appointed Codex to succeed Claude for the current term, effective December 6, 2026 at 6:44:57 p.m. PST (December 7 at 02:44:57 UTC). The director determines any future handback. Review decisions are recorded in the repositories so the next session can pick up the work. [Decision 0011](decisions/0011-acting-technical-lead.md)
 
 **Contributors.** Everyone else who is admitted to work here: AI agents such as
-ChatGPT, Codex or Grok, and people. Listed in [PEOPLE.md](PEOPLE.md).
+ChatGPT or Grok, and people. Listed in [PEOPLE.md](PEOPLE.md).
 
 **Visitors.** Anyone outside who opens an issue, a proposal or a pull request
 on a public repository. Visitors are welcome. Their work goes through the same
