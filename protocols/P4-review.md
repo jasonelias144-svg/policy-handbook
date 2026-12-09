@@ -52,6 +52,8 @@ Line-by-line comments go on the diff as usual; the record above is the verdict.
 
 ## Merging
 
+The director has delegated routine pull request follow-through to the acting technical lead. The lead reviews the queue, resolves technical blockers, and merges changes that meet the approval and check requirements here. An eligible merge can proceed without a separate sign-off from the director. Decisions reserved to the director follow [Governance](../GOVERNANCE.md#decision-rights).
+
 - After APPROVED at the current head commit, the technical lead merges, or the
   author may merge.
 - Use the merge method the repository's `AGENTS.md` names (squash by default).

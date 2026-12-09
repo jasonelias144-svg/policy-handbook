@@ -45,6 +45,8 @@
 
 ## Log
 
+- 2026-12-09 UTC. Recorded the director’s delegation of routine merge follow-through in [P4](protocols/P4-review.md#merging) and archived the [November succession proposal](history/2026-11-25-succession-proposal.md). Decision 0011 governs the current appointment.
+
 - 2026-12-09 UTC. Reconciled the November 25 contributor onboarding with the December appointment. The [roster](PEOPLE.md) records Codex once.
 
 - 2026-12-07 UTC. Jason appointed Codex acting technical lead for all project repositories. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
