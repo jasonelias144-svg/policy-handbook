@@ -10,9 +10,10 @@
 ## Context
 
 Some of the project's work stops before it is finished. Some ideas are never
-built at all. Until now, the records have described such work as "closed" or
-"aborted": the Drive's Archive holds "records from earlier aborted phases",
-and Involute's STATUS says the competition work is closed.
+built at all. Until now, the records have called such work "aborted", or
+closed it without saying it could be taken up again: the founder described
+the Drive's Archive as holding "records from earlier aborted phases", and
+Involute's STATUS says Design B (OP-52) "closes without being built".
 
 On 2026-12-26 the founder said how such work is to be seen and kept:
 
@@ -40,10 +41,11 @@ decision.
 
 1. **Nothing is treated as aborted.** Unfinished work is set aside for
    possible later development. That holds for everything.
-2. **Set-aside work is kept,** with only what decision 0016's exceptions
-   require removed, and goes public as a corrected version, as
-   [decision 0032](0032-private-is-temporary.md) says, so that it can be
-   "developed from where they left off".
+2. **Set-aside work is kept,** with only what decision 0016's exceptions and
+   other people's rights require removed
+   ([decision 0032](0032-private-is-temporary.md)), and goes public as a
+   corrected version, so that, in his words, undeveloped branches "can be
+   revisited later and developed from where they left off".
 3. **The founder's words are quoted in Open Inquiry,** at his request.
 
 ## How the technical lead applies it
@@ -56,8 +58,10 @@ them, through a new record that supersedes this one.
   that were never built.
 - **A note for each set-aside line of work** (the founder's "branches", not
   Git branches), kept with its files: what exists, where it stopped, what the
-  next step would have been, and where the files are. The note is written for
-  whoever picks the work up, who may know none of its history.
+  next step would have been, and where the files are; and, where something had
+  to be removed, what kind of thing was removed (decision 0017's change log).
+  The note is written for whoever picks the work up, who may know none of its
+  history.
 - **Git branches:** before a Git branch that holds set-aside work is deleted
   under [P9's branch hygiene](../protocols/P9-repositories.md#branch-hygiene),
   its work is kept, in a pull request or a tag, with its note.
@@ -69,15 +73,16 @@ them, through a new record that supersedes this one.
 
 - **Silver Tide Cove:** the material is scrubbed of personal family details
   and kept as an example of an idea that was set aside. The edition doesn't
-  exist yet: the technical lead is to build it by script, with a change log.
+  exist yet: the technical lead is to build it by script, with a change log,
+  as [decision 0017](0017-open-inquiry-is-the-public-record.md) asks.
   Nothing of it is published without the founder's word
   ([decision 0019](0019-five-minutes-then-judgment.md),
   [decision 0032](0032-private-is-temporary.md)).
 - **Involute:** the competition work stays closed, at the founder's word of
-  2026-12-25. The quantum circuits work is set aside, not aborted. Its own
-  track's best result (round 8, a public score of 4.10880) and Design B
-  (task OP-52), which was never built, are the starting point if it is taken
-  up again.
+  2026-12-25. The quantum circuits work is set aside, not aborted. It stopped
+  at its own track's best result (round 8, a public score of 4.10880); Design
+  B (task OP-52), never built, would have been the next step. Involute's
+  STATUS keeps its note.
 - **The Drive's Archive** (the technical lead's reading): the earlier phases
   kept there are set aside, not aborted. Each gets its note as it is examined
   under decision 0032.
