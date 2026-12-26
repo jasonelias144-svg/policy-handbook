@@ -24,8 +24,9 @@ script and with a change log. [P9](../protocols/P9-repositories.md#renaming-or-m
 already asks for a fresh copy of the clean files when private material is in
 a repository's history. What is new here: private becomes temporary for each
 file, not only for each repository; the purpose is full and open records, as
-a principle; it applies to every holding, the Drive included; and the move
-begins now.
+a principle; corrected public versions, which 0017 set out for Open Inquiry's
+records and P9 for a repository's history, become the path for every
+holding, the Drive included; and the move begins now.
 
 On 2026-12-26, when the technical lead had said Open Inquiry was private (it
 was already public), the founder answered:
@@ -51,11 +52,13 @@ what decision 0016 keeps private.**
 2. **What private is for:** files are held privately only while they are
    examined and corrected. What decision 0016's three exceptions keep private
    stays private for good, and what others hold rights to stays private
-   unless they allow it to be shared.
+   unless they allow it to be shared (decision 0016's check on other
+   people's rights).
 3. **What each private holding becomes:** a corrected version in a public
    repository.
    - The correction removes only what decision 0016's three exceptions and
-     other people's rights require.
+     other people's rights require, and anything the founder asks to hold
+     back (see the technical lead's additions below).
    - The public version says what kind of thing was removed and where,
      without repeating it, as [decision 0017](0017-open-inquiry-is-the-public-record.md)
      already asks.
@@ -82,15 +85,16 @@ what decision 0016 keeps private.**
   - `open-inquiry-private`: the original Open Inquiry records, from which the
     public editions are built (OP-50).
   - `open-worlds-private`: the restricted Open Worlds source and run records.
-    The private halves of the project's keys are kept there too, and stay
+    The private halves of the Open Worlds keys are kept there too, and stay
     private under decision 0016's third exception.
 - **Material that is personal stays out of every public version.** Examples
   are the family material behind Silver Tide Cove, the founder's personal
   circumstances, and other people's details.
 - **The technical lead adds these ways of carrying this out:**
   - holdings move one at a time;
-  - when the founder asks to hold something back until an event, the
-    correction holds it back too, and the event is written down with it;
+  - when the founder asks to hold something back, until an event or until
+    he says otherwise, the correction holds it back too, and his words, and
+    the event if there is one, are written down with it;
   - the handbook's STATUS lists what is private, why, and the next step for
     each.
 - **What doesn't change:** decisions 0010, 0014 and 0016 stand.
