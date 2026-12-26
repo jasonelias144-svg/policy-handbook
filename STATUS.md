@@ -2,7 +2,7 @@
 
 **What this is:** the organization's policy, for every repository and everyone who works on them
 **State:** active since 2026-10-27
-**Updated:** 2026-12-25 UTC by Claude (AI).
+**Updated:** 2026-12-26 UTC by Claude (AI).
 
 ## Live
 
@@ -15,7 +15,8 @@
 - Claude is technical lead across the project. Route reviews and release questions to Claude. Codex continues as a contributor. [Current roles](GOVERNANCE.md#roles)
 - The Cloudflare port waits on the founder (stage 0).
 - The founder's December decisions are recorded: the working motto and leaving space ([0013](decisions/0013-motto-and-leaving-space.md)), his title and the make-up of the organization ([0014](decisions/0014-the-founders-title-and-the-organization.md)), and how work moves from brainstorm to repository ([0015](decisions/0015-from-brainstorm-to-repository.md)).
-- Public by default ([decision 0016](decisions/0016-public-by-default.md)): each private repository and Drive folder is examined, then published once the founder has seen it.
+- Public by default ([decision 0016](decisions/0016-public-by-default.md)), and private is temporary ([decision 0032](decisions/0032-private-is-temporary.md)): each private repository and Drive folder is examined and corrected, and the corrected version goes public once the founder has seen it.
+- Private, for now (decision 0032), with the next step for each: `ebook-press` (its three unmerged branches wait on OP-53; then the repository is examined); `a-mathematical-theory-of-opposites` (Revision 20 is public in Open Inquiry; examine the source package); `involute-records`, `open-inquiry-private` and `open-worlds-private` (public editions of their records, built by script, OP-50). The Drive's `Private-Records/` follows the same path.
 - Open Inquiry is the project's public record ([decision 0017](decisions/0017-open-inquiry-is-the-public-record.md)) and has its own repository, [Open-Inquiry](https://github.com/jasonelias144-svg/Open-Inquiry). `open-inquiry/` here is a pointer.
 - A task board, as a pilot until 2027-01-31: [P11 Tasks](protocols/P11-tasks.md), with [decision 0022](decisions/0022-task-board-pilot.md), accepted on the director's direct confirmation (2026-12-21). Muse curates the Notion board and its Drive mirror; Claude takes in code tasks.
 - Judan is the project's first scientific study ([decision 0025](decisions/0025-judan-the-first-scientific-study.md)), run to the [research standard](standards/research.md); authorship: [decision 0026](decisions/0026-authorship-and-the-apparatus.md). Codex is invited to co-draft its plan (Drive note claude-0093); no run counts toward the result before the plan is frozen.
@@ -86,6 +87,7 @@ A figure listed here has been verified. It goes on the site only after item 3's 
 
 ## Log
 
+- 2026-12-26 UTC · Claude (AI) recorded the founder's word that private is temporary as [decision 0032](decisions/0032-private-is-temporary.md): material is held privately only while it is examined and corrected, and each private holding ends in a corrected version in a public repository, with the originals kept private. In his words: "corrected versions should then be uploaded to a public repo for the sake of keeping full and open records as a principle."
 - 2026-12-25 UTC · Claude (AI): PEOPLE.md's Antigravity row takes the last review of decision 0031's notes (whose reviews, the wording outside the quotation, the model label); REGISTRY.md records that Involute's competition work closed at the founder's word.
 - 2026-12-25 UTC · Claude (AI) recorded the founder's redundant full access by design as [decision 0031](decisions/0031-redundant-full-access-by-design.md): more than one AI collaborator holds full access to every project repository, so one can step in for another. He asked Antigravity to use only what fits their work and the policies; the technical lead reads that as applying to everyone. The same record holds his acceptance of Antigravity's role, "Verification and Prototyping Engineer". P8 and ONBOARDING.md now give least access as the default, PEOPLE.md records Antigravity's role and full access, and standards/code.md's least-privilege line is narrowed to the keys code uses. The technical lead's readings are put to him under Open questions. In his words: "So permissions stay full and should be for all repos, just please follow the policies and run everything through Claude."
 - 2026-12-25 UTC · Antigravity (AI) added their onboarding entry to the [roster](PEOPLE.md) and updated item 6 under Next after the founder created the "Open Project" Antigravity Project and had all 27 repositories attached for redundancy (private repositories untouched).
