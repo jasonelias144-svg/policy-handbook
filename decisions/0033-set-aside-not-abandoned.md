@@ -41,10 +41,10 @@ decision.
 
 1. **Nothing is treated as aborted.** Unfinished work is set aside for
    possible later development. That holds for everything.
-2. **Set-aside work is kept,** with only what decision 0016's exceptions and
-   other people's rights require removed
-   ([decision 0032](0032-private-is-temporary.md)), and goes public as a
-   corrected version, so that, in his words, undeveloped branches "can be
+2. **Set-aside work is kept,** with only what
+   [decision 0032](0032-private-is-temporary.md) allows removed (what decision
+   0016's exceptions and other people's rights require, and anything the
+   founder asks to hold back), and goes public as a corrected version, so that, in his words, undeveloped branches "can be
    revisited later and developed from where they left off".
 3. **The founder's words are quoted in Open Inquiry,** at his request.
 
