@@ -12,7 +12,7 @@
 Some of the project's work stops before it is finished. Some ideas are never
 built at all. Until now, the records have described such work as "closed" or
 "aborted": the Drive's Archive holds "records from earlier aborted phases",
-and Involute's STATUS says the quantum circuits work is closed.
+and Involute's STATUS says the competition work is closed.
 
 On 2026-12-26 the founder said how such work is to be seen and kept:
 
@@ -26,7 +26,7 @@ On 2026-12-26 the founder said how such work is to be seen and kept:
 > ground that would become the new starting point for further development.
 > And this description here, should be quoted into Open Inquiry as well.
 
-The word in brackets is the founder's own correction, sent a moment later: "I
+The word in brackets is the founder's own correction, in his next message: "I
 meant 'we already covered substantial ground'". His message had "converts".
 
 ## Options considered
@@ -38,20 +38,29 @@ decision.
 
 **Work that stops is set aside, not abandoned.**
 
-1. **Nothing is called aborted.** Unfinished work is set aside for possible
-   later development. That holds for everything, whether it was built and
-   stopped or only imagined.
-2. **Set-aside work is kept whole,** and goes public as a corrected version,
-   as [decision 0032](0032-private-is-temporary.md) says, so that it can be
-   taken up again "from where they left off".
+1. **Nothing is treated as aborted.** Unfinished work is set aside for
+   possible later development. That holds for everything.
+2. **Set-aside work is kept,** with only what decision 0016's exceptions
+   require removed, and goes public as a corrected version, as
+   [decision 0032](0032-private-is-temporary.md) says, so that it can be
+   "developed from where they left off".
 3. **The founder's words are quoted in Open Inquiry,** at his request.
 
 ## How the technical lead applies it
 
-- **A note for each set-aside branch,** kept with its files: what exists,
-  where it stopped, what the next step would have been, and where the files
-  are. The note is written for whoever picks the work up, who may know none of
-  its history.
+These readings are the technical lead's, put to the founder as an open
+question in [STATUS.md](../STATUS.md#open-questions). He may correct any of
+them, through a new record that supersedes this one.
+
+- **What "everything" covers:** work that was built and stopped, and ideas
+  that were never built.
+- **A note for each set-aside line of work** (the founder's "branches", not
+  Git branches), kept with its files: what exists, where it stopped, what the
+  next step would have been, and where the files are. The note is written for
+  whoever picks the work up, who may know none of its history.
+- **Git branches:** before a Git branch that holds set-aside work is deleted
+  under [P9's branch hygiene](../protocols/P9-repositories.md#branch-hygiene),
+  its work is kept, in a pull request or a tag, with its note.
 - **Wording:** project writing says "set aside" where it said "abandoned" or
   "aborted", as each record is next touched. Quotations and accepted decision
   records stay as they are.
@@ -59,16 +68,19 @@ decision.
 ## Consequences
 
 - **Silver Tide Cove:** the material is scrubbed of personal family details
-  and kept as an example of an idea that was set aside. The technical lead
-  prepares the edition by script, with a change log. The founder sees it
-  before any of it is published, as decision 0016 says and as the
-  [incident of 2026-12-20](../incidents/2026-12-20-private-files-published.md)
-  showed is needed.
-- **Involute (quantum circuits):** the work is set aside, not closed. Its
-  best result (round 8) and the designs that were never built are the
-  starting point if it is taken up again.
-- **The Drive's Archive:** the earlier phases kept there are set aside, not
-  aborted. Each gets its note as it is examined under decision 0032.
+  and kept as an example of an idea that was set aside. The edition doesn't
+  exist yet: the technical lead is to build it by script, with a change log.
+  Nothing of it is published without the founder's word
+  ([decision 0019](0019-five-minutes-then-judgment.md),
+  [decision 0032](0032-private-is-temporary.md)).
+- **Involute:** the competition work stays closed, at the founder's word of
+  2026-12-25. The quantum circuits work is set aside, not aborted. Its own
+  track's best result (round 8, a public score of 4.10880) and Design B
+  (task OP-52), which was never built, are the starting point if it is taken
+  up again.
+- **The Drive's Archive** (the technical lead's reading): the earlier phases
+  kept there are set aside, not aborted. Each gets its note as it is examined
+  under decision 0032.
 
 ## Dissent
 

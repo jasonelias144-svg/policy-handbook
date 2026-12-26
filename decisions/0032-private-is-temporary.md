@@ -20,9 +20,12 @@ Drive folder is examined first: what falls under the exceptions is removed or
 kept back in the Drive's `Private-Records/`, and everything else is prepared
 for publication. [Decision 0017](0017-open-inquiry-is-the-public-record.md)
 set out how public editions of Open Inquiry's private records are built, by
-script and with a change log. Neither said, as a principle for every private
-holding, that private is only a stage on the way to a corrected public
-version.
+script and with a change log. [P9](../protocols/P9-repositories.md#renaming-or-making-public)
+already asks for a fresh copy of the clean files when private material is in
+a repository's history. What is new here: private becomes temporary for each
+file, not only for each repository; the purpose is full and open records, as
+a principle; it applies to every holding, the Drive included; and the move
+begins now.
 
 On 2026-12-26, when the technical lead had said Open Inquiry was private (it
 was already public), the founder answered:
@@ -47,27 +50,27 @@ what decision 0016 keeps private.**
    repositories, so that the full record is open.
 2. **What private is for:** files are held privately only while they are
    examined and corrected. What decision 0016's three exceptions keep private
-   stays private for good.
+   stays private for good, and what others hold rights to stays private
+   unless they allow it to be shared.
 3. **What each private holding becomes:** a corrected version in a public
    repository.
    - The correction removes only what decision 0016's three exceptions and
-     other people's rights require, or what the founder has asked to hold
-     until a stated event.
+     other people's rights require.
    - The public version says what kind of thing was removed and where,
      without repeating it, as [decision 0017](0017-open-inquiry-is-the-public-record.md)
      already asks.
 4. **The originals:** where a holding can't go public as it is, its original
    stays private, in its private repository or the Drive's `Private-Records/`,
    as the source the corrected version is built from.
-5. **When:** the move begins now, one holding at a time, as each is scrubbed.
+5. **When:** the move begins now, as each holding is scrubbed.
 
 ## Consequences
 
-- **The founder sees each corrected version before it is published, and each
-  repository before its visibility changes,** as decisions
-  [0016](0016-public-by-default.md) and
-  [0019](0019-five-minutes-then-judgment.md) and
-  [P9](../protocols/P9-repositories.md#renaming-or-making-public) say.
+- **The founder sees and gives his word on each corrected version before it
+  is published, and sees each repository before its visibility changes,** as
+  decisions [0016](0016-public-by-default.md) and
+  [0019](0019-five-minutes-then-judgment.md), and
+  [P9](../protocols/P9-repositories.md#renaming-or-making-public), say.
 - **Every private holding has a path to a public version.** On 2026-12-26 the
   project's private repositories were the five below. Each is examined, and
   either goes public itself or gets a corrected public version built from it.
@@ -79,17 +82,18 @@ what decision 0016 keeps private.**
   - `open-inquiry-private`: the original Open Inquiry records, from which the
     public editions are built (OP-50).
   - `open-worlds-private`: the restricted Open Worlds source and run records.
+    The private halves of the project's keys are kept there too, and stay
+    private under decision 0016's third exception.
 - **Material that is personal stays out of every public version.** Examples
   are the family material behind Silver Tide Cove, the founder's personal
   circumstances, and other people's details.
-- **The technical lead adds two ways of carrying this out:**
-  - when something is held back only until an event, as the founder has asked
-    for some records "for now", the event is written down with it;
+- **The technical lead adds these ways of carrying this out:**
+  - holdings move one at a time;
+  - when the founder asks to hold something back until an event, the
+    correction holds it back too, and the event is written down with it;
   - the handbook's STATUS lists what is private, why, and the next step for
     each.
-- **What doesn't change:** decisions 0010, 0014 and 0016 stand. Publishing
-  anything that might be private waits for the founder's word (decision 0019),
-  and so does changing a repository's visibility.
+- **What doesn't change:** decisions 0010, 0014 and 0016 stand.
 
 ## Dissent
 
